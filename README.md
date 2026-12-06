@@ -4,7 +4,7 @@
 
 ## Просмотр
 
-Откройте `index.html` локально или включите **Settings → Pages → Deploy from a branch → main / (root)** для публикации по адресу `https://jousille.github.io/layko-art-test/`.
+Откройте `index.html` локально или включите **Settings → Pages → Deploy from a branch → develop / (root)** для публикации по адресу `https://jousille.github.io/layko-art/`.
 
 ## Структура
 - `index.html` — главная страница, разделы и контент.
